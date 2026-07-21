@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0065_000.yaml, hash: 'sha256:d3ce42f9200872b1e422bfccdbedeba408e758e335103fb8666485ce1d562cd8'}
+  - {seq: 0, filename: KR6d0065_000.yaml, hash: 'sha256:c77d0a9563dba982d0f1a6e07afce7381da8bbaf206adc41c58e992fe2dd159d'}
   - {seq: 1, filename: KR6d0065_001.yaml, hash: 'sha256:bab560a52e3ddefdacbbb70f6ce1c93272e090ac2bb3c992f922bb6cd060074c'}
   - {seq: 2, filename: KR6d0065_002.yaml, hash: 'sha256:9d2392e914a7674f4a7fad5c746ac3b6c3fafbccd3c81f5b300ba4f95d70831e'}
   - {seq: 3, filename: KR6d0065_003.yaml, hash: 'sha256:dca5daf34f7cd9b37169a1daf319389033f7f10bd809df022bee52da9880e09e'}
@@ -35,7 +35,7 @@ assets:
   - {seq: 11, filename: KR6d0065_011.yaml, hash: 'sha256:54c3f236a957163e98ec4eb9a29468125283cdcd24cc5c39bee417ed75fcf0b3'}
   - {seq: 12, filename: KR6d0065_012.yaml, hash: 'sha256:5f4a1d72d37eff64371b06e178e8cede9bf726684afe6a3270d63fb8a00dbd4a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0065_000.markers.yaml, hash: 'sha256:fc229962f62d00bd82aaee1db2329bba78505cb6b21efe86f80433dc3e0cf878'}
+  - {seq: 0, role: markers, filename: assets/KR6d0065_000.markers.yaml, hash: 'sha256:d9cb5695b77383752ed0ba118813b7404c4a93ea35ab32c9cfb9b9795579289f'}
   - {seq: 1, role: markers, filename: assets/KR6d0065_001.markers.yaml, hash: 'sha256:9f1f7cf6ebe41623b3df8098aa00417a574510da78b2d3d7ebe7fe43a2a55753'}
   - {seq: 2, role: markers, filename: assets/KR6d0065_002.markers.yaml, hash: 'sha256:a7c4dc3da7ab34164c38cc5842c7e1074bb2394613cbeacb1049a35d7b699370'}
   - {seq: 3, role: markers, filename: assets/KR6d0065_003.markers.yaml, hash: 'sha256:854b77da6c1ad5db305d40cbd2a742ea6e53ab3ac079e922a56f0bbc897d7baa'}
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0065_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 目次
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0065_X_000-mulu-2
     span:
-    - front
+    - body
     - 271
     - 271
   label: No. 600-A 刻法華入疏序
@@ -479,7 +479,7 @@ table_of_contents:
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:1a3908c9723a4ed2282963be3c7b94a8d9a866bb02e9d34ff31abcc46472db5d
+hash: sha256:6ba180f1d9efd95ebe2998604e7db7a08bdb2fabece835aaee0aa6a03da4e766
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
